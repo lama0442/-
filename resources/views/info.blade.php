@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Info Page</title>
+</head>
+<body>
+
+<h2>بيانات المستخدم</h2>
+
+<p>الاسم: {{ $name }}</p>
+<p>العمر: {{ $age }}</p>
+<p>المدينة: {{ $city }}</p>
+
+</body>
+</html>
